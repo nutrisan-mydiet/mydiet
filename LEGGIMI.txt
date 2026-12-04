@@ -1,0 +1,2 @@
+NutriSan MyDiet 0.3 – solo dati fittizi.
+Per prova PC aprire index.html. Per PWA pubblicare tutti i file insieme su hosting HTTPS; Android Chrome: menu Installa app/Aggiungi a schermata Home; iPhone Safari: Condividi > Aggiungi alla schermata Home. Non è ancora pubblicata. Per prova locale PC: python -m http.server 8000 nella cartella e aprire http://localhost:8000. Dati locali non cifrati, nessuna sincronizzazione o notifica. Il passaggio a un altro indirizzo non trasferisce i dati.
