@@ -1,1 +1,1 @@
-MyDiet 0.8 – demo. Caricare tutti i sei file nella root GitHub Pages. Non inserire dati reali. Non disinstallare la PWA.
+MyDiet 0.8.1 - Caricare tutti i sei file nella radice del repository. Non cancellare i dati dei siti. Solo dati dimostrativi.
