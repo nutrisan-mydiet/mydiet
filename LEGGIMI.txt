@@ -1,1 +1,1 @@
-MyDiet 0.6.1 - solo dati fittizi. Caricare i sei file nella radice GitHub Pages.
+MyDiet 0.7: promemoria interni, nessun push ad app chiusa. Solo dati fittizi.
