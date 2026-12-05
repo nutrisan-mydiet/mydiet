@@ -1,1 +1,1 @@
-MyDiet 0.6 - solo dati fittizi. Pubblicare i sei file nella radice GitHub. Importare il JSON demo separatamente dal telefono.
+MyDiet 0.6.1 - solo dati fittizi. Caricare i sei file nella radice GitHub Pages.
