@@ -1,1 +1,1 @@
-NutriSan MyDiet 0.5.1 - solo dati fittizi. Caricare tutti i sei file nella radice del repository esistente. Aprire online, chiudere e riaprire la PWA dopo la pubblicazione. Non cancellare i dati locali.
+MyDiet 0.6 - solo dati fittizi. Pubblicare i sei file nella radice GitHub. Importare il JSON demo separatamente dal telefono.
