@@ -1,1 +1,4 @@
-MyDiet 0.8.1 - Caricare tutti i sei file nella radice del repository. Non cancellare i dati dei siti. Solo dati dimostrativi.
+MyDiet 0.9.0 — SOLO DEMO, nessuna autenticazione reale.
+Caricare tutti i sei file nella stessa cartella GitHub Pages. Non cancellare i dati del browser.
+Invito NUTRISAN-DEMO-09; email mario@example.invalid; password DemoNutrisan09!
+Nessuna email inviata, nessuna credenziale personale da usare. Dati precedenti conservati nello stesso browser. Accesso richiesto a ogni ricarica.
